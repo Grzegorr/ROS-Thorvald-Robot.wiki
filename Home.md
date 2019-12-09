@@ -1,3 +1,6 @@
+
+
+
 ### Introduction:
 The wiki is split into pages based on functionality. For each there is information on how to run the functionality, principles of working, nodes and topics involved, how to run an known issues sections.
 
@@ -9,4 +12,4 @@ The wiki is split into pages based on functionality. For each there is informati
 5. Single frame weed map generation
 6. Picture to camera's frame transformation
 7. Transformation from camera's frame to map
-8. Generationg a full weed map
+8. Generating a full weed map
